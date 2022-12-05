@@ -1,0 +1,11 @@
+Welcome to the community wiki!
+
+## If you have time to help...
+
+In addition to our formal [contributing guides](https://github.com/json-schema-org/community/blob/main/CONTRIBUTING.md), individual JSON Schema core team members can link to up to three things on which they would most like to get feedback:
+
+### @handrews
+
+* [Discussion #236](https://github.com/json-schema-org/referencing/blob/main/draft-handrews-jri.md): Making annotation collection practical (reducing memory consumption and other performance impacts)
+* [Discussion #241](https://github.com/json-schema-org/community/discussions/241): Forbidding non-vocabulary keywords (includes clarification that custom "simple value annotation" vocabularies can be supported without needing custom code)
+* [JSON Reference and Identification](https://github.com/json-schema-org/referencing/blob/main/draft-handrews-jri.md) (proposed specification, [context](https://github.com/json-schema-org/referencing), [background](https://github.com/json-schema-org/referencing/blob/main/BACKGROUND.md))
