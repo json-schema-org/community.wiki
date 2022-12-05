@@ -8,4 +8,4 @@ In addition to our formal [contributing guides](https://github.com/json-schema-o
 
 * [Discussion #236](https://github.com/json-schema-org/referencing/blob/main/draft-handrews-jri.md): Making annotation collection practical (reducing memory consumption and other performance impacts)
 * [Discussion #241](https://github.com/json-schema-org/community/discussions/241): Forbidding non-vocabulary keywords (includes clarification that custom "simple value annotation" vocabularies can be supported without needing custom code)
-* [JSON Reference and Identification](https://github.com/json-schema-org/referencing/blob/main/draft-handrews-jri.md) (proposed specification, [context](https://github.com/json-schema-org/referencing), [background](https://github.com/json-schema-org/referencing/blob/main/BACKGROUND.md))
+* JSON Reference and Identification (JRI): [proposed specification](https://github.com/json-schema-org/referencing/blob/main/draft-handrews-jri.md), [context](https://github.com/json-schema-org/referencing), [background](https://github.com/json-schema-org/referencing/blob/main/BACKGROUND.md)
