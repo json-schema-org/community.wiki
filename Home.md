@@ -14,3 +14,7 @@ In addition to our formal contributing guides ([community](https://github.com/js
 
 * [Test Suite PR #619](https://github.com/json-schema-org/JSON-Schema-Test-Suite/pull/619): Adding output tests to the test suite.  Looking for feedback from JSON Schema implementation owners/maintainers/contributors regarding approach.
 * [Spec Issue #1319](https://github.com/json-schema-org/json-schema-spec/issues/1319): Deciding which output units are needed in the output.  How tightly does the spec need to define this?
+
+### @relequestual
+
+* [Discussion #286](https://github.com/json-schema-org/community/discussions/286): Let's write a Charter. The opening discussion for writing a charter for the JSON Schema Org.
