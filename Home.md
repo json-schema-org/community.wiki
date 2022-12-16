@@ -18,3 +18,7 @@ In addition to our formal contributing guides ([community](https://github.com/js
 ### @relequestual
 
 * [Discussion #286](https://github.com/json-schema-org/community/discussions/286): Let's write a Charter. The opening discussion for writing a charter for the JSON Schema Org.
+
+### @jdesrosiers
+
+* [PR #1368](https://github.com/json-schema-org/json-schema-spec/pull/1368): Document minimal process necessary for an interim release. Let me know if this is an acceptable starting point for us to iterate on.
