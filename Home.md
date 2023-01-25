@@ -12,7 +12,7 @@ In addition to our formal contributing guides ([community](https://github.com/js
 
 ### @gregsdennis
 
-* [Test Suite PR #619](https://github.com/json-schema-org/JSON-Schema-Test-Suite/pull/619): Adding output tests to the test suite.  Looking for feedback from JSON Schema implementation owners/maintainers/contributors regarding approach.
+* [Discussion #295](https://github.com/orgs/json-schema-org/discussions/295): Aligning views on stability guarantees, their implications, and community perception
 * [Spec Issue #1319](https://github.com/json-schema-org/json-schema-spec/issues/1319): Deciding which output units are needed in the output.  How tightly does the spec need to define this?
 
 ### @relequestual
