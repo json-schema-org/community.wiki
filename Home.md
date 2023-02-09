@@ -14,6 +14,6 @@ In addition to our formal contributing guides ([community](https://github.com/js
 ### @relequestual
 
 * [Discussion #286](https://github.com/json-schema-org/community/discussions/286): Let's write a Charter. The opening discussion for writing a charter for the JSON Schema Org.
-* [Discussion #286 section 4.2 proposal (Decision-making and Voting)](https://github.com/json-schema-org/community/discussions/286#discussioncomment-4391296)
+* [Discussion #286 Section 4.3: Other Project Roles (optional) (Decision-making and Voting)](https://github.com/json-schema-org/community/discussions/286#discussioncomment-4391297) - What other roles could/should we have?
 
 ### @jdesrosiers
