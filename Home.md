@@ -6,7 +6,7 @@ In addition to our formal contributing guides ([community](https://github.com/js
 
 ### @gregsdennis
 
-* [Discussion #295](https://github.com/orgs/json-schema-org/discussions/295): Aligning views on stability guarantees, their implications, and community perception **(nearly done)**.
+* [Discussion #329](https://github.com/orgs/json-schema-org/discussions/329): Deciding how to remove support for unknown keywords in a still-kinda-supported way.
 * [Discussion #323](https://github.com/orgs/json-schema-org/discussions/323): Creating Spectral linting rules for JSON Schema.
 * [Discussion #236](https://github.com/orgs/json-schema-org/discussions/236): Making annotation collection practical - filtering which annotations are collected or ignored to help improve performance.
 * [Spec Issue #1319](https://github.com/json-schema-org/json-schema-spec/issues/1319): Deciding which output units are needed in the output.  How tightly does the spec need to define this?
