@@ -6,7 +6,6 @@ In addition to our formal contributing guides ([community](https://github.com/js
 
 ### @gregsdennis
 
-* [Discussion #329](https://github.com/orgs/json-schema-org/discussions/329): Deciding how to remove support for unknown keywords in a still-kinda-supported way.
 * [Discussion #342](https://github.com/orgs/json-schema-org/discussions/342): Are optional vocabularies useful?
 * [Draft PR #1370](https://github.com/json-schema-org/json-schema-spec/pull/1370): Splitting output into its own spec.  Also includes text for:
   * [Discussion #236](https://github.com/orgs/json-schema-org/discussions/236): Making annotation collection practical - filtering which annotations are collected or ignored to help improve performance.
